@@ -1,0 +1,105 @@
+{% extends "base.html" %}
+
+{% block title %}EvoFolio - Dashboard{% endblock %}
+
+{% block content %}
+<div class="min-h-screen py-8 bg-gradient-to-br from-gray-50 to-gray-100">
+    <div class="max-w-6xl mx-auto px-4">
+        <div class="text-center mb-12">
+            <h1 class="text-3xl font-bold text-gray-800 mb-2">Your Portfolio Journey</h1>
+            <p class="text-gray-600">Select your experience level to get started</p>
+        </div>
+        
+        <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-8">
+            
+            <!-- Fresher Card -->
+            <div class="bg-white rounded-xl shadow-lg overflow-hidden border border-gray-200 hover:shadow-xl transition-shadow">
+                <div class="bg-gradient-to-r from-blue-500 to-indigo-600 h-32"></div>
+                <div class="p-6">
+                    <h3 class="text-xl font-bold text-gray-800 mb-2">Fresher</h3>
+                    <p class="text-gray-600 mb-4">Just starting your career journey</p>
+                    <ul class="space-y-2 mb-6">
+                        <li class="flex items-center"><span class="text-green-500 mr-2">✓</span>Entry-level positions</li>
+                        <li class="flex items-center"><span class="text-green-500 mr-2">✓</span>Internship opportunities</li>
+                        <li class="flex items-center"><span class="text-green-500 mr-2">✓</span>Basic skill development</li>
+                    </ul>
+                    <button onclick="window.location.href='/fresher'" 
+                      class="w-full bg-blue-600 hover:bg-blue-700 text-white py-2 rounded-lg transition">
+                      Select Fresher
+                    </button>
+
+                </div>
+            </div>
+
+            <!-- Junior Card -->
+            <div class="bg-white rounded-xl shadow-lg overflow-hidden border border-gray-200 hover:shadow-xl transition-shadow">
+                <div class="bg-gradient-to-r from-yellow-500 to-amber-600 h-32"></div>
+                <div class="p-6">
+                    <h3 class="text-xl font-bold text-gray-800 mb-2">Junior</h3>
+                    <p class="text-gray-600 mb-4">1-2 years of experience</p>
+                    <ul class="space-y-2 mb-6">
+                        <li class="flex items-center"><span class="text-yellow-500 mr-2">✓</span>Small module ownership</li>
+                        <li class="flex items-center"><span class="text-yellow-500 mr-2">✓</span>Basic debugging</li>
+                        <li class="flex items-center"><span class="text-yellow-500 mr-2">✓</span>Team collaboration</li>
+                    </ul>
+                    <button class="w-full bg-yellow-600 hover:bg-yellow-700 text-white py-2 rounded-lg transition">
+                        Select Junior
+                    </button>
+                </div>
+            </div>
+
+            <!-- Mid Card -->
+            <div class="bg-white rounded-xl shadow-lg overflow-hidden border border-gray-200 hover:shadow-xl transition-shadow">
+                <div class="bg-gradient-to-r from-blue-500 to-indigo-600 h-32"></div>
+                <div class="p-6">
+                    <h3 class="text-xl font-bold text-gray-800 mb-2">Mid</h3>
+                    <p class="text-gray-600 mb-4">2-5 years of experience</p>
+                    <ul class="space-y-2 mb-6">
+                        <li class="flex items-center"><span class="text-blue-500 mr-2">✓</span>Own project sections</li>
+                        <li class="flex items-center"><span class="text-blue-500 mr-2">✓</span>Mentor juniors</li>
+                        <li class="flex items-center"><span class="text-blue-500 mr-2">✓</span>Code optimization</li>
+                    </ul>
+                    <button class="w-full bg-blue-600 hover:bg-blue-700 text-white py-2 rounded-lg transition">
+                        Select Mid
+                    </button>
+                </div>
+            </div>
+
+            <!-- Senior Card -->
+            <div class="bg-white rounded-xl shadow-lg overflow-hidden border border-gray-200 hover:shadow-xl transition-shadow">
+                <div class="bg-gradient-to-r from-purple-500 to-violet-600 h-32"></div>
+                <div class="p-6">
+                    <h3 class="text-xl font-bold text-gray-800 mb-2">Senior</h3>
+                    <p class="text-gray-600 mb-4">5-8 years of experience</p>
+                    <ul class="space-y-2 mb-6">
+                        <li class="flex items-center"><span class="text-purple-500 mr-2">✓</span>Technical expert</li>
+                        <li class="flex items-center"><span class="text-purple-500 mr-2">✓</span>Mentor juniors</li>
+                        <li class="flex items-center"><span class="text-purple-500 mr-2">✓</span>Code reviews</li>
+                    </ul>
+                    <button class="w-full bg-purple-600 hover:bg-purple-700 text-white py-2 rounded-lg transition">
+                        Select Senior
+                    </button>
+                </div>
+            </div>
+
+            <!-- Lead / Principal Card -->
+            <div class="bg-white rounded-xl shadow-lg overflow-hidden border border-gray-200 hover:shadow-xl transition-shadow">
+                <div class="bg-gradient-to-r from-rose-500 to-pink-600 h-32"></div>
+                <div class="p-6">
+                    <h3 class="text-xl font-bold text-gray-800 mb-2">Lead / Principal</h3>
+                    <p class="text-gray-600 mb-4">8+ years of experience</p>
+                    <ul class="space-y-2 mb-6">
+                        <li class="flex items-center"><span class="text-rose-500 mr-2">✓</span>Visionary & strategic leader</li>
+                        <li class="flex items-center"><span class="text-rose-500 mr-2">✓</span>Cross-team coordination</li>
+                        <li class="flex items-center"><span class="text-rose-500 mr-2">✓</span>Innovation leadership</li>
+                    </ul>
+                    <button class="w-full bg-rose-600 hover:bg-rose-700 text-white py-2 rounded-lg transition">
+                        Select Lead / Principal
+                    </button>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</div>
+{% endblock %}

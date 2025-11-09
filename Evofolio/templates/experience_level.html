@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Select Experience Level - EvoFolio</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+  />
+  <style>
+    /* Card hover and selected styles */
+    .card-hover {
+      border: 2px solid #e5e7eb;
+      transition: all 0.3s ease;
+      cursor: pointer;
+    }
+    .card-hover:hover {
+      box-shadow: 0 10px 15px -3px rgba(0,0,0,0.1),
+                  0 4px 6px -2px rgba(0,0,0,0.05);
+      transform: translateY(-3px);
+    }
+    .card-selected {
+      border-color: #6366f1;
+      box-shadow: 0 0 0 4px rgba(99,102,241,0.4);
+      transform: scale(1.05);
+    }
+
+    /* Scroll bar customization */
+    .scrollbar::-webkit-scrollbar {
+      height: 8px;
+    }
+    .scrollbar::-webkit-scrollbar-thumb {
+      background-color: rgba(99,102,241,0.4);
+      border-radius: 10px;
+    }
+  </style>
+</head>
+
+<body class="min-h-screen flex items-center justify-center relative overflow-hidden p-4 bg-gradient-to-br from-gray-100 via-indigo-50 to-purple-100">
+
+  <!-- Background dots / pattern -->
+  <div class="absolute inset-0 bg-[radial-gradient(circle_at_1px_1px,_rgba(0,0,0,0.05)_1px,_transparent_0)] bg-[size:20px_20px]"></div>
+
+  <!-- Light blobs for gradient effect -->
+  <div class="absolute inset-0 overflow-hidden">
+    <div class="absolute w-72 h-72 bg-indigo-300 opacity-30 blur-3xl top-10 left-10"></div>
+    <div class="absolute w-80 h-80 bg-purple-400 opacity-30 blur-3xl bottom-10 right-10"></div>
+  </div>
+
+  <!-- Main Card -->
+  <div class="relative z-10 w-full max-w-6xl bg-white/90 backdrop-blur-lg shadow-2xl rounded-xl border border-gray-200">
+    <div class="text-center pb-8 pt-10">
+      <h1 class="text-3xl font-bold text-gray-800">Your Portfolio Journey</h1>
+      <p class="text-lg mt-2 text-gray-600">Select your experience level to begin</p>
+    </div>
+
+    <div class="px-8 pb-10 overflow-x-auto scrollbar">
+      <div class="grid grid-cols-1 md:grid-cols-5 gap-4 min-w-max">
+        
+        <!-- Fresher -->
+        <div id="card-fresher" class="card-hover rounded-xl bg-gradient-to-br from-green-50 to-emerald-50 p-4" onclick="selectLevel('fresher')">
+          <div class="flex justify-between items-start">
+            <div>
+              <h2 class="text-lg font-semibold">Fresher / Entry</h2>
+              <p class="text-xs mt-1 text-green-700">(0–1 years)</p>
+            </div>
+            <span id="badge-fresher" class="hidden bg-indigo-600 text-white text-xs px-2 py-1 rounded-full">Selected</span>
+          </div>
+          <p class="mt-2 text-gray-600 text-sm">Starting your professional path</p>
+          <ul class="mt-3 space-y-1 text-gray-700 text-xs">
+            <li><i class="fas fa-check text-green-600 mr-1"></i>Basic HTML/CSS</li>
+            <li><i class="fas fa-check text-green-600 mr-1"></i>Intro to Python/JS</li>
+            <li><i class="fas fa-check text-green-600 mr-1"></i>Simple projects</li>
+          </ul>
+        </div>
+
+        <!-- Junior -->
+        <div id="card-junior" class="card-hover rounded-xl bg-gradient-to-br from-yellow-50 to-amber-50 p-4" onclick="selectLevel('junior')">
+          <div class="flex justify-between items-start">
+            <div>
+              <h2 class="text-lg font-semibold">Junior</h2>
+              <p class="text-xs mt-1 text-yellow-700">(1–2 years)</p>
+            </div>
+            <span id="badge-junior" class="hidden bg-indigo-600 text-white text-xs px-2 py-1 rounded-full">Selected</span>
+          </div>
+          <p class="mt-2 text-gray-600 text-sm">Learning and contributing</p>
+          <ul class="mt-3 space-y-1 text-gray-700 text-xs">
+            <li><i class="fas fa-check text-yellow-600 mr-1"></i>Small module ownership</li>
+            <li><i class="fas fa-check text-yellow-600 mr-1"></i>Basic debugging</li>
+            <li><i class="fas fa-check text-yellow-600 mr-1"></i>Team collaboration</li>
+          </ul>
+        </div>
+
+        <!-- Mid -->
+        <div id="card-mid" class="card-hover rounded-xl bg-gradient-to-br from-blue-50 to-indigo-50 p-4" onclick="selectLevel('mid')">
+          <div class="flex justify-between items-start">
+            <div>
+              <h2 class="text-lg font-semibold">Mid Level</h2>
+              <p class="text-xs mt-1 text-blue-700">(2–5 years)</p>
+            </div>
+            <span id="badge-mid" class="hidden bg-indigo-600 text-white text-xs px-2 py-1 rounded-full">Selected</span>
+          </div>
+          <p class="mt-2 text-gray-600 text-sm">Independent contributor</p>
+          <ul class="mt-3 space-y-1 text-gray-700 text-xs">
+            <li><i class="fas fa-check text-blue-600 mr-1"></i>Own project sections</li>
+            <li><i class="fas fa-check text-blue-600 mr-1"></i>Mentor juniors</li>
+            <li><i class="fas fa-check text-blue-600 mr-1"></i>Code optimization</li>
+          </ul>
+        </div>
+
+        <!-- Senior -->
+        <div id="card-senior" class="card-hover rounded-xl bg-gradient-to-br from-purple-50 to-violet-50 p-4" onclick="selectLevel('senior')">
+          <div class="flex justify-between items-start">
+            <div>
+              <h2 class="text-lg font-semibold">Senior</h2>
+              <p class="text-xs mt-1 text-purple-700">(5–8 years)</p>
+            </div>
+            <span id="badge-senior" class="hidden bg-indigo-600 text-white text-xs px-2 py-1 rounded-full">Selected</span>
+          </div>
+          <p class="mt-2 text-gray-600 text-sm">Technical expert and guide</p>
+          <ul class="mt-3 space-y-1 text-gray-700 text-xs">
+            <li><i class="fas fa-check text-purple-600 mr-1"></i>Architect complex systems</li>
+            <li><i class="fas fa-check text-purple-600 mr-1"></i>Code reviews</li>
+            <li><i class="fas fa-check text-purple-600 mr-1"></i>Team leadership</li>
+          </ul>
+        </div>
+
+        <!-- Lead -->
+        <div id="card-lead" class="card-hover rounded-xl bg-gradient-to-br from-rose-50 to-pink-50 p-4" onclick="selectLevel('lead')">
+          <div class="flex justify-between items-start">
+            <div>
+              <h2 class="text-lg font-semibold">Lead / Principal</h2>
+              <p class="text-xs mt-1 text-rose-700">(8+ years)</p>
+            </div>
+            <span id="badge-lead" class="hidden bg-indigo-600 text-white text-xs px-2 py-1 rounded-full">Selected</span>
+          </div>
+          <p class="mt-2 text-gray-600 text-sm">Visionary & strategic leader</p>
+          <ul class="mt-3 space-y-1 text-gray-700 text-xs">
+            <li><i class="fas fa-check text-rose-600 mr-1"></i>Architectural vision</li>
+            <li><i class="fas fa-check text-rose-600 mr-1"></i>Cross-team coordination</li>
+            <li><i class="fas fa-check text-rose-600 mr-1"></i>Innovation leadership</li>
+          </ul>
+        </div>
+
+      </div>
+
+      <!-- Continue Button -->
+      <div class="mt-10 flex justify-center">
+        <button
+          id="continue-btn"
+          class="px-8 py-3 text-base bg-gradient-to-r from-indigo-600 to-purple-600 hover:from-indigo-700 hover:to-purple-700 text-white rounded-lg shadow-lg transition-all disabled:opacity-50 disabled:cursor-not-allowed"
+          disabled
+          onclick="continueToNextStep()"
+        >
+          Continue
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- JS Logic -->
+  <script>
+    let selectedLevel = null;
+
+    function selectLevel(level) {
+      document.querySelectorAll('[id^="card-"]').forEach(card => {
+        card.classList.remove("card-selected");
+      });
+      document.querySelectorAll('[id^="badge-"]').forEach(badge => {
+        badge.classList.add("hidden");
+      });
+
+      const selectedCard = document.getElementById(`card-${level}`);
+      selectedCard.classList.add("card-selected");
+      document.getElementById(`badge-${level}`).classList.remove("hidden");
+
+      selectedLevel = level;
+      document.getElementById("continue-btn").disabled = false;
+    }
+
+    function continueToNextStep() {
+      if (selectedLevel) {
+        window.location.href = `/fresher_wizard?level=${selectedLevel}`;
+      } else {
+        alert("Please select your experience level before continuing.");
+      }
+    }
+  </script>
+
+</body>
+</html>

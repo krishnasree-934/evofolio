@@ -1,0 +1,28 @@
+/* Custom styles if needed */
+body {
+    font-family: 'Inter', sans-serif;
+}
+
+/* Ensure proper scrolling on all devices */
+.overflow-y-auto {
+    -webkit-overflow-scrolling: touch;
+}
+
+/* Custom scrollbar styling */
+.overflow-y-auto::-webkit-scrollbar {
+    width: 8px;
+}
+
+.overflow-y-auto::-webkit-scrollbar-track {
+    background: rgba(0,0,0,0.05);
+    border-radius: 4px;
+}
+
+.overflow-y-auto::-webkit-scrollbar-thumb {
+    background: rgba(0,0,0,0.2);
+    border-radius: 4px;
+}
+
+.overflow-y-auto::-webkit-scrollbar-thumb:hover {
+    background: rgba(0,0,0,0.3);
+}

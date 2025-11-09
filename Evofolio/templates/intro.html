@@ -1,0 +1,130 @@
+{% extends "base.html" %}
+
+{% block title %}EvoFolio - Introduction{% endblock %}
+
+{% block content %}
+<div class="min-h-screen flex items-center justify-center relative overflow-hidden py-8">
+    <!-- Background paint splatter effect -->
+    <div class="absolute inset-0 bg-gradient-to-b from-gray-100 to-gray-50"></div>
+    <div class="absolute inset-0 flex items-center justify-center">
+        <div class="flex space-x-4">
+            <div class="w-32 h-32 rounded-full bg-red-500 opacity-80"></div>
+            <div class="w-40 h-40 rounded-full bg-orange-400 opacity-80 -mt-8"></div>
+            <div class="w-36 h-36 rounded-full bg-yellow-300 opacity-80"></div>
+            <div class="w-44 h-44 rounded-full bg-purple-500 opacity-80 -mt-10"></div>
+            <div class="w-32 h-32 rounded-full bg-blue-500 opacity-80"></div>
+            <div class="w-40 h-40 rounded-full bg-green-400 opacity-80 -mt-6"></div>
+        </div>
+    </div>
+    
+    <!-- Reflection effect -->
+    <div class="absolute bottom-0 left-0 right-0 h-32 bg-gradient-to-t from-white/30 to-transparent"></div>
+    
+    <!-- Main Content -->
+    <div class="relative z-10 w-full max-w-4xl bg-white/90 backdrop-blur-sm shadow-xl rounded-lg p-6 mx-4">
+        <div class="text-center mb-8">
+            <h1 class="text-3xl md:text-4xl font-bold text-gray-800 mb-2">Welcome to EvoFolio</h1>
+            <p class="text-lg text-gray-600">Your personalized career journey starts here</p>
+        </div>
+        
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8 mb-10">
+            <div class="bg-gradient-to-br from-blue-50 to-indigo-50 p-6 rounded-xl border border-blue-100">
+                <h3 class="text-xl font-bold text-gray-800 mb-3 flex items-center">
+                    <span class="bg-blue-500 text-white rounded-full w-8 h-8 flex items-center justify-center mr-2">🎯</span>
+                    Objectives
+                </h3>
+                <ul class="space-y-2">
+                    <li class="flex items-start">
+                        <span class="text-green-500 mr-2">✓</span>
+                        <span>Empower users to build personalized career portfolios</span>
+                    </li>
+                    <li class="flex items-start">
+                        <span class="text-green-500 mr-2">✓</span>
+                        <span>Provide role-based guidance across experience levels</span>
+                    </li>
+                    <li class="flex items-start">
+                        <span class="text-green-500 mr-2">✓</span>
+                        <span>Support growth from Fresher to Lead roles</span>
+                    </li>
+                </ul>
+            </div>
+            
+            <div class="bg-gradient-to-br from-purple-50 to-pink-50 p-6 rounded-xl border border-purple-100">
+                <h3 class="text-xl font-bold text-gray-800 mb-3 flex items-center">
+                    <span class="bg-purple-500 text-white rounded-full w-8 h-8 flex items-center justify-center mr-2">🔍</span>
+                    Scope
+                </h3>
+                <ul class="space-y-2">
+                    <li class="flex items-start">
+                        <span class="text-green-500 mr-2">✓</span>
+                        <span>Focuses on career clarity, role selection, and portfolio generation</span>
+                    </li>
+                    <li class="flex items-start">
+                        <span class="text-green-500 mr-2">✓</span>
+                        <span>Includes multiple roles like Data Analyst, Developer, AI Engineer</span>
+                    </li>
+                    <li class="flex items-start">
+                        <span class="text-green-500 mr-2">✓</span>
+                        <span>Expands into summary, experience, and visual presentation</span>
+                    </li>
+                </ul>
+            </div>
+            
+            <div class="bg-gradient-to-br from-green-50 to-teal-50 p-6 rounded-xl border border-green-100">
+                <h3 class="text-xl font-bold text-gray-800 mb-3 flex items-center">
+                    <span class="bg-green-500 text-white rounded-full w-8 h-8 flex items-center justify-center mr-2">📦</span>
+                    Deliverables
+                </h3>
+                <ul class="space-y-2">
+                    <li class="flex items-start">
+                        <span class="text-green-500 mr-2">✓</span>
+                        <span>Login/signup system with user profile</span>
+                    </li>
+                    <li class="flex items-start">
+                        <span class="text-green-500 mr-2">✓</span>
+                        <span>Experience and role selection modules</span>
+                    </li>
+                    <li class="flex items-start">
+                        <span class="text-green-500 mr-2">✓</span>
+                        <span>Dynamic portfolio builder (coming soon)</span>
+                    </li>
+                </ul>
+            </div>
+            
+            <div class="bg-gradient-to-br from-amber-50 to-orange-50 p-6 rounded-xl border border-amber-100">
+                <h3 class="text-xl font-bold text-gray-800 mb-3 flex items-center">
+                    <span class="bg-amber-500 text-white rounded-full w-8 h-8 flex items-center justify-center mr-2">📅</span>
+                    Timeline & Risk Mitigation
+                </h3>
+                <ul class="space-y-2">
+                    <li class="flex items-start">
+                        <span class="text-green-500 mr-2">✓</span>
+                        <span>Phase 1: User authentication (Completed)</span>
+                    </li>
+                    <li class="flex items-start">
+                        <span class="text-green-500 mr-2">✓</span>
+                        <span>Phase 2: Role & experience selection (Current)</span>
+                    </li>
+                    <li class="flex items-start">
+                        <span class="text-green-500 mr-2">✓</span>
+                        <span>Risk: Regular backups and modular development</span>
+                    </li>
+                </ul>
+            </div>
+        </div>
+        
+        <div class="text-center mb-8">
+            <div class="bg-gray-200 border-2 border-dashed rounded-xl w-full h-48 flex items-center justify-center mb-6">
+                <span class="text-gray-500">Project Visualization</span>
+            </div>
+            <p class="text-gray-600 mb-8 max-w-2xl mx-auto">
+                EvoFolio is an interactive platform designed to guide users through personalized career and portfolio experiences. 
+                It helps you choose your professional level and explore tailored options that match your goals.
+            </p>
+
+            <!-- ✅ Updated button -->
+            <a href="{{ url_for('experience_level') }}" class="bg-blue-600 hover:bg-blue-700 text-white px-6 py-2 rounded-lg transition">Get Started</a>
+        </div>
+    </div>
+</div>
+{% endblock %}
